@@ -17,5 +17,4 @@ Ubuntu SMP Tue Nov 14 13:30:08 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux
 ![image](https://github.com/Bikara950225/llm_blog/assets/126752862/c47a40e3-4779-4a4c-9086-7234894ffd10)
 
 # 三、安装PostgreSQL的向量数据库插件
-
-
+TODO
